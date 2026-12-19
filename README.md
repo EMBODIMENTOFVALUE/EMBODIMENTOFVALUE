@@ -33,7 +33,9 @@
                 <br>
         MIA fandom dni
                 <br>
-        I just like faputa & her lore
+        I just like faputa
+                        <br>
+        & her lore
       </details>
       <details>
         <summary> 　　EXTRA</summary>
