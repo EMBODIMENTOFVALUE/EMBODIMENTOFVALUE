@@ -29,8 +29,6 @@
                 <br>
         interact with care
                 <br>
-        I'm not in the MIA fandon
-                <br>
         MIA fandom dni
                 <br>
         I just like faputa
