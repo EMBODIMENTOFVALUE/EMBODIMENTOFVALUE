@@ -1,4 +1,4 @@
-<img src="https://files.catbox.moe/ph8ulp.gif" align="left" width="410">
+<img src="https://files.catbox.moe/ph8ulp.gif" align="left" width="400">
 <div align="center">
 
   ![](https://komarev.com/ghpvc/?username=EMBODIMENTOFVALUE&color=9e0000&style=flat&label=　+　+　+ICH+WERDE+SIE+AUSROTTEN,+SOSU!+　+　+　)
